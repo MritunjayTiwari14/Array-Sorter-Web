@@ -55,7 +55,7 @@ let oldHeading = document.querySelector("h1");
 let sortedArray = document.getElementById("sorted");
 oldHeading.innerHTML = "Unsorted Elements = [ ";
 for(let i =0; i<n; i++) {
-    arr[i] = prompt("Enter the Element :");
+    arr[i] = Number(prompt("Enter the Element :"));
     oldHeading.innerText = oldHeading.innerText + ` ${arr[i]},`;
 }
 
