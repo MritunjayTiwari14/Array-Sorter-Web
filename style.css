@@ -1,0 +1,44 @@
+* {
+    background-color: black;
+    color: greenyellow;
+}
+
+h1 {
+    margin: 50px;
+    padding: 50px 50px 50px 50px;
+    text-align: center;
+    font-size: 50px;
+    border-radius: 40px;
+    /* background-color: seashell; */
+    border: 5px solid greenyellow;
+}
+
+button {
+    padding: 20px;
+    border-radius: 50px;
+    margin-left: 300px;
+    font-size: 50px;
+    display: flex;
+    background-color: black;
+    color: greenyellow;
+    border: 2px solid greenyellow;
+}
+
+button:active {
+    background-color: yellowgreen;
+    color: black;
+}
+
+/* h1:hover {
+    background-color: yellowgreen;
+    color: black    ;
+}
+
+h1:active {
+    background-color: yellowgreen;
+} */
+
+button:hover {
+    background-color: yellowgreen;
+    color: black;
+}
